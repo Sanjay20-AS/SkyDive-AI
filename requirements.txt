@@ -1,0 +1,11 @@
+mss
+opencv-python
+numpy
+Pillow
+pyautogui
+fastapi
+uvicorn[standard]
+pydantic
+faster-whisper
+sounddevice
+scipy
