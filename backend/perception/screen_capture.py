@@ -11,7 +11,7 @@ class ScreenCapture:
     def __init__(
     self,
     fps=5,
-    max_width=1280,
+    max_width=960,
     frame_buffer=None,
     detect_changes=True
 ):

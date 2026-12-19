@@ -48,6 +48,7 @@ def ai_worker():
 
 capture = ScreenCapture(
     fps=5,
+    max_width=960,
     frame_buffer=buffer,
     detect_changes=False
 )
